@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+    background-color: #faf6ee;
+    color: #2f3e34;
+  }
+}
+
+@keyframes gentle-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes gentle-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-gentle-float {
+  animation: gentle-float 3.6s ease-in-out infinite;
+}
+
+.animate-gentle-fade {
+  animation: gentle-fade-in 0.35s ease-out both;
+}
+
+@keyframes plant-sway {
+  0%, 100% {
+    transform: rotate(-1.5deg);
+  }
+  50% {
+    transform: rotate(1.5deg);
+  }
+}
+
+@keyframes sleepy-zzz {
+  0% {
+    opacity: 0;
+    transform: translateY(4px) scale(0.85);
+  }
+  40% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-14px) scale(1.05);
+  }
+}
+
+.animate-plant-sway {
+  transform-origin: 100px 145px;
+  animation: plant-sway 4.5s ease-in-out infinite;
+}
+
+.animate-sleepy-zzz {
+  animation: sleepy-zzz 2.8s ease-in-out infinite;
+}
